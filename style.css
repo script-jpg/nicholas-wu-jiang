@@ -1,0 +1,91 @@
+#about {
+    width: 60%;
+}
+
+.bg {
+    background-color: rgba(30,35,48,255);
+    background-size: cover;
+    background-position: center; /* Optional but usually desirable */
+    background-repeat: initial;
+    display: block;
+    text-align: center;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h1 {
+  text-align: center;
+  display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.list-content {
+    text-align: left;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+.unstyled-link {
+    color: inherit;        /* Keeps the text color the same as its parent */
+    text-decoration: underline;  /* Keeps the underline */
+  }
+
+.content {
+    margin: 0 auto;
+    background-color: rgba(30,35,48,255);
+    width: 40%;
+    text-align: center;
+    color: #aeb4c6;
+
+    border-radius: 10px;
+    border: 2px solid #aeb4c6;
+    margin-top: 20px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.outer-wrapper {
+  display: flex;
+  justify-content: center; /* Centers inner content in page */
+ }
+
+.img-text-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.img-text-wrapper img {
+  height: 100px;
+  height: auto;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  background-color: #aeb4c6;
+  border-radius: 10px;
+  width: 20%;
+  padding: 10px;
+  /* margin-top: 20px; */
+}
+
+hr {
+  border: 0;
+  clear:both;
+  display:block;
+  width: 96%;               
+  background-color:#aeb4c6;
+  height: 1px;
+}
