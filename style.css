@@ -1,28 +1,9 @@
-.scroll_diag {
-    background-size: 40px 40px;
-    animation: diag 60s linear infinite;
+#about {
+    width: 75%;
 }
-
-
-@keyframes diag {
-    0% {
-        background-position-x: 0%;
-        background-position-y: 0%;
-    }
-    100% {
-        background-position-x: -100%;
-        background-position-y: 100%;
-        
-    }
-}
-
-    pre {
-      font-family: monospace;
-      white-space: pre;
-    }
 
 .bg {
-    background-image: url("./img/cubicle_quant_3.png");
+    background-color: rgba(30,35,48,255);
     background-size: cover;
     background-position: center; /* Optional but usually desirable */
     background-repeat: initial;
@@ -30,28 +11,13 @@
     text-align: center;
 }
 
-html, body {
-  margin: 0;
-  padding: 0;
-  font-family: "MS PGothic", sans-serif;
-}
-
-.y-axis-flip-animation {
-  animation: y-axis-flip 1s ease-in-out infinite alternate;
-}
-
-@keyframes y-axis-flip {
-  0% {
-    transform: rotateY(0deg);
-  }
-  100% {
-    transform: rotateY(180deg);
-  }
-}
-
 body {
-  position: relative;
-  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
 }
 
 h1 {
@@ -75,7 +41,7 @@ h1 {
 .content {
     margin: 0 auto;
     background-color: rgba(30,35,48,255);
-    max-width: 40%;
+    width: 40%;
     text-align: center;
     color: #aeb4c6;
 
@@ -104,12 +70,6 @@ h1 {
   height: auto;
 }
 
-pre {
-  font-family: monospace;
-  white-space: pre;
-  text-align: left;
-}
-
 .socials {
   display: flex;
   justify-content: center;
@@ -129,13 +89,3 @@ hr {
   background-color:#aeb4c6;
   height: 1px;
 }
-
-.blink {
-      animation: blinker 2s step-start infinite;
-    }
-
-    @keyframes blinker {
-      50% {
-        opacity: 50%;
-      }
-    }
